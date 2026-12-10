@@ -19,8 +19,8 @@
     "clients:package": "node scripts/check-client-packages.mjs"
   },
   "devDependencies": {
-    "@fontsource-variable/dm-sans": "^5.3.0",
-    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
     "@resvg/resvg-js": "^2.6.2",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
